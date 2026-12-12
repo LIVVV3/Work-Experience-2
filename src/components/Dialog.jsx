@@ -34,7 +34,10 @@ export default function Dialog({ title, onClose, children, footer }) {
       onMouseDown={(e) => {
         if (e.target === e.currentTarget) {
           e.preventDefault()
-          onClose()}}}>
+          onClose()
+        }
+      }
+    }>
       <div className="dialog" role="dialog" aria-modal="true" aria-label={title} ref={panelRef}>
         <div className="dialog__head">
           <h3 className="dialog__title">{title}</h3>
